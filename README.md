@@ -1,3 +1,4 @@
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 [![make.fun](https://make.fun/badge/news-image-20261128/kaamuhdi/news-28-nov.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 [![make.fun rank](https://make.fun/badge/news-image-20261128/kaamuhdi/news-28-nov/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 [![make.fun reward](https://make.fun/badge/news-image-20261128/kaamuhdi/news-28-nov/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
